@@ -37,6 +37,8 @@ You get a one-line conclusion first, then the breakdown, then what to do about i
 3. Tools change, and so does what people do with them.
 4. Shutting the door doesn't stop change, but the worry is real and worth respecting.
 
+It also checks the key words (what does "waste" actually mean here?) and digs up the hidden premises an argument quietly depends on.
+
 The full steps are in [`serious-thinking/SKILL.md`](serious-thinking/SKILL.md).
 
 ## License

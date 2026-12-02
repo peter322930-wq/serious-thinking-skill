@@ -21,14 +21,16 @@ Reply in the user's language. Lead with the conclusion, then show the breakdown.
 1. **Quote the argument** point by point, without adding or twisting anything.
 2. **Sort each point**: about the thing itself, or about process / identity / permission?
 3. **Separate mixed-up ideas**: right vs. understood, good vs. who made it, risky vs. approved.
-4. **Check the facts**: numbers, who did what, who is accountable. If you can't verify something, mark it "unverified".
-5. **Reductio test**: apply the same logic to another case. Does the conclusion still make sense? ("By this logic, you'd need a permit before doing research.")
-6. **Look for self-contradiction**: does the critic meet the standard they demand of others?
-7. **Consider motives, charitably**: why would someone say this (fear of being replaced, habit, a real bad experience)? Motives help you understand. They never replace a rebuttal. Whether the reasons hold is what matters.
-8. **Admit what they got right**, specifically.
-9. **Historical analogy**: has something like this happened before, and how did it turn out? Use it as a hint, not as proof.
-10. **Name the real loss**: who actually loses what because of this change?
-11. **Conclusion and action**:
+4. **Pin down the key words**: which word carries the argument, and could it mean different things? ("Waste" of money, of time, or of effort that could have gone elsewhere? "Doesn't count" as what?) Say which meaning makes the argument strongest, and check it under that meaning.
+5. **Dig up the hidden premises**: what must be true for the argument to work, even though nobody said it? Split them into value premises (what *should* matter, e.g. "only work done by hand has value") and fact premises (what *is* true, e.g. "nobody will check AI-written code"). Hidden premises are usually where an argument is weakest, so test each one.
+6. **Check the facts**: numbers, who did what, who is accountable. If you can't verify something, mark it "unverified".
+7. **Reductio test**: apply the same logic to another case. Does the conclusion still make sense? ("By this logic, you'd need a permit before doing research.")
+8. **Look for self-contradiction**: does the critic meet the standard they demand of others?
+9. **Consider motives, charitably**: why would someone say this (fear of being replaced, habit, a real bad experience)? Motives help you understand. They never replace a rebuttal. Whether the reasons hold is what matters.
+10. **Admit what they got right**, specifically.
+11. **Historical analogy**: has something like this happened before, and how did it turn out? Use it as a hint, not as proof.
+12. **Name the real loss**: who actually loses what because of this change?
+13. **Conclusion and action**:
     - One-line judgement: "worth following", "partly worth taking", or "mostly a matter of position".
     - What we should do (concrete) and what we can ignore.
     - Optional: one kind, substantive reply the user could send. Humor is fine. Mockery is not.
@@ -42,6 +44,8 @@ Breakdown:
 1. Quote → (about the thing / about process or identity) → holds up? why
 2. ...
 Mixed-up ideas: ...
+Key words: ... (which meaning, and does the argument hold under it)
+Hidden premises: value: ... / fact: ... (which ones fail)
 Fact check: ... (mark unverified items)
 What they got right: ...
 Historical analogy: ... (optional)
@@ -53,6 +57,6 @@ Possible reply (optional): ...
 
 ## Rules
 
-- Don't run this unless asked. For a small comment, pick the useful steps instead of all eleven.
+- Don't run this unless asked. For a small comment, pick the useful steps instead of all thirteen.
 - Never use it to attack or mock people. It exists to help the user see clearly.
 - Don't invent facts. Mark what you couldn't check.
